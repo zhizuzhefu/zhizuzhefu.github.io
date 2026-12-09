@@ -1,4 +1,4 @@
-/* Shellcove · Cloud Agent — single-path i18n (zh / en)
+/* Shellcove · Agent Teams — single-path i18n (zh / en)
    Loaded synchronously in <head>, before first paint:
    1. pick language: ?lang= > localStorage > navigator default
    2. set <html data-lang> so CSS shows only the matching .lz / .le spans
