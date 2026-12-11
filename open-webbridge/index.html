@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-lang="zh" data-title-zh="Open WebBridge｜让 AI Agent 控制已登录的 Chrome 浏览器" data-title-en="Open WebBridge | AI Agent Browser Control for Chrome" data-desc-zh="免费开源的 Chrome 扩展，让 AI Agent 控制你已登录的浏览器，执行点击、填表和截图。配套程序支持 Windows、macOS 和 Linux。" data-desc-en="Free, open-source Chrome extension for AI agents to control your signed-in browser tabs. Works with a local companion on Windows, macOS, and Linux.">
+<html lang="zh-CN" data-lang="zh" data-title-zh="Open WebBridge｜让 AI Agent 控制已登录的 Chrome 浏览器" data-title-en="Open WebBridge | AI Agent Browser Control for Chrome" data-desc-zh="免费开源的 Chrome 扩展与配套程序，内置 MCP Server，支持跨主机直连与文件回传，让 AI Agent 控制你已登录的 Chrome 完成交互、等待、抓包 Mock 与自动化测试。" data-desc-en="Free, open-source Chrome extension and companion with a built-in MCP server, cross-host control, wait_for, console, Fetch mocking, and trace for AI browser automation and testing.">
 <head>
   <meta charset="utf-8">
   <script src="/assets/clean-url.js"></script>
@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&amp;display=swap">
   <title>Open WebBridge｜让 AI Agent 控制已登录的 Chrome 浏览器</title>
-  <meta name="description" content="免费开源的 Chrome 扩展，让 AI Agent 控制你已登录的浏览器，执行点击、填表和截图。配套程序支持 Windows、macOS 和 Linux。">
+  <meta name="description" content="免费开源的 Chrome 扩展与配套程序，内置 MCP Server，支持跨主机直连与文件回传，让 AI Agent 控制你已登录的 Chrome 完成交互、等待、抓包 Mock 与自动化测试。">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://apps.zhizuzhefu.com/open-webbridge/">
   <link rel="alternate" hreflang="zh-Hans" href="https://apps.zhizuzhefu.com/open-webbridge/">
@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="Open WebBridge">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="Open WebBridge｜让 AI Agent 控制已登录的 Chrome 浏览器">
-  <meta property="og:description" content="让 AI Agent 使用你已登录的 Chrome。扩展和配套程序免费开源，支持 Windows、macOS 和 Linux。">
+  <meta property="og:description" content="让 AI Agent 通过 CLI 或内置 MCP Server 操控已登录的 Chrome，支持跨主机直连、多条件等待、抓包 Mock、Console 捕获与失败自动截图留证。">
   <meta property="og:url" content="https://apps.zhizuzhefu.com/open-webbridge/">
   <meta property="og:image" content="https://apps.zhizuzhefu.com/open-webbridge/icon.png?v=50d9941b">
   <meta property="og:image:alt" content="Open WebBridge 图标">
@@ -32,7 +32,7 @@
     "@type": "SoftwareApplication",
     "@id": "https://apps.zhizuzhefu.com/open-webbridge/#software",
     "name": "Open WebBridge",
-    "description": "免费开源的 Chrome 扩展及本地配套程序，让 AI Agent 控制你已登录的 Chrome 浏览器，读取网页、点击、填表和截图。",
+    "description": "免费开源的 Chrome 扩展及配套程序，内置 stdio MCP Server，支持跨主机直连与文件回传，让 AI Agent 控制你已登录的 Chrome 完成页面交互、智能等待、网络拦截 Mock 与自动化测试。",
     "url": "https://apps.zhizuzhefu.com/open-webbridge/",
     "inLanguage": ["zh-Hans", "en"],
     "applicationCategory": "DeveloperApplication",
@@ -69,16 +69,18 @@
     <section class="card page-title">
       <div class="eyebrow"><span class="lz">Open WebBridge · AI Agent 控制浏览器</span><span class="le">Open WebBridge · Browser control for AI agents</span></div>
       <h1><span class="lz">让 AI 助手操作你正在用的 Chrome。</span><span class="le">AI browser automation in your own Chrome.</span></h1>
-      <p class="hero-lead"><span class="lz">让 AI 助手使用你已登录的 Chrome 读取网页、点击、填表、截图和导出 PDF。扩展连接同一台电脑上的配套程序，无需注册 Open WebBridge 账号。</span><span class="le">Let your AI agent read pages, click, fill forms, and export screenshots or PDFs using your signed-in Chrome profile. The extension connects to a companion program on the same computer. No Open WebBridge account is needed.</span></p>
+      <p class="hero-lead"><span class="lz">让 AI 助手通过 CLI 或内置 MCP Server 使用你已登录的 Chrome 读取网页、交互操作、智能等待、网络 Mock 与导出全页截图或 PDF。支持本机运行与跨主机直连，无需注册 Open WebBridge 账号。</span><span class="le">Let your AI agent drive your signed-in Chrome via CLI or the built-in MCP server — read pages, interact, wait for SPA state, mock network requests, and capture full-page screenshots or PDFs. Works locally or across hosts with no Open WebBridge account.</span></p>
       <div class="hero-actions">
         <a class="download-cta" href="https://chromewebstore.google.com/detail/open-webbridge/hioldppfhhbhgnnopkemdndhbmpfdgdj"><span class="lz">从 Chrome 应用商店安装</span><span class="le">Install from the Chrome Web Store</span></a>
-        <span class="hero-note"><span class="lz">免费开源 · 需安装本机配套程序</span><span class="le">Free and open source · Local companion required</span></span>
+        <span class="hero-note"><span class="lz">免费开源 · 支持 CLI 与 MCP Server</span><span class="le">Free and open source · CLI &amp; MCP server</span></span>
       </div>
       <div class="pill-row">
         <span class="pill"><span class="lz">桌面版 Chrome</span><span class="le">Desktop Chrome</span></span>
         <span class="pill">macOS · Linux · Windows</span>
-        <span class="pill"><span class="lz">沿用登录会话</span><span class="le">Existing browser sessions</span></span>
-        <span class="pill"><span class="lz">网页标注</span><span class="le">Page annotations</span></span>
+        <span class="pill"><span class="lz">内置 MCP Server</span><span class="le">Built-in MCP server</span></span>
+        <span class="pill"><span class="lz">跨主机直连</span><span class="le">Cross-host direct</span></span>
+        <span class="pill"><span class="lz">沿用登录会话</span><span class="le">Existing sessions</span></span>
+        <span class="pill"><span class="lz">自动化测试与标注</span><span class="le">Testing &amp; annotations</span></span>
       </div>
     </section>
 
@@ -115,11 +117,36 @@
       </section>
 
       <section class="card section" id="example">
-        <h2><span class="lz">让 AI Agent 控制本机 Chrome</span><span class="le">Give a local AI agent control of Chrome</span></h2>
-        <p><span class="lz">连接扩展后，Codex CLI、Claude Code 等能运行本地命令的 AI 助手可以使用 Open WebBridge。先在终端试跑下面两条命令，确认能打开网页并读取页面结构，再让助手调用。</span><span class="le">Once the extension is connected, agents that can run local commands, such as Codex CLI and Claude Code, can use Open WebBridge. Try these two commands in a terminal to verify you can open a page and read its structure, then have the agent call them.</span></p>
+        <h2><span class="lz">接入 AI Agent（CLI、MCP 与跨主机）</span><span class="le">Connect AI agents (CLI, MCP &amp; remote host)</span></h2>
+        <p><span class="lz">连接扩展后，Codex CLI、Claude Code 等命令行智能体可直接通过 CLI 调用；Cursor、Claude Desktop 等 MCP 客户端可直接启动内置 stdio MCP Server。先在终端试跑下面命令确认连通：</span><span class="le">Once the extension is connected, command-line agents like Codex CLI and Claude Code can call the CLI directly, while MCP clients like Cursor and Claude Desktop can launch the built-in stdio MCP server. Try these commands in a terminal first:</span></p>
         <p><code>open-webbridge call navigate --session demo --args '{"url":"<wbr>https://example.org",<wbr>"newTab":true}'</code></p>
-        <p><code>open-webbridge call snapshot --session demo</code></p>
+        <p><code>open-webbridge call snapshot --session demo --args '{"interactiveOnly":true}'</code></p>
+        <h3><span class="lz">内置 MCP Server</span><span class="le">Built-in MCP server</span></h3>
+        <p><span class="lz">无需额外桥接程序，直接在 MCP 客户端配置启动命令即可暴露全部浏览器工具、状态查询与操作追踪：</span><span class="le">No extra wrapper needed — point your MCP client at the binary to expose all browser tools, status checks, and trace logging:</span></p>
+        <p><code>open-webbridge mcp</code></p>
+        <h3><span class="lz">跨主机直连（零 SSH 套壳）</span><span class="le">Cross-host direct connection (no SSH wrapper)</span></h3>
+        <p><span class="lz">在运行 Chrome 的机器上执行 <code>open-webbridge bind remote</code> 后，调用端配置环境变量即可像本地一样执行 <code>status</code>、<code>call</code> 与 <code>mcp</code>，截图和 PDF 会自动回传并落盘到调用端本机：</span><span class="le">After running <code>open-webbridge bind remote</code> on the Chrome host, set environment variables on the caller machine to run <code>status</code>, <code>call</code>, and <code>mcp</code> just like local mode — screenshots and PDFs are automatically returned to the caller's local disk:</span></p>
+        <p><code>OWB_DAEMON="http://<wbr>&lt;remote-host&gt;:9234" OWB_TOKEN="&lt;token&gt;" open-webbridge status</code></p>
         <p><a href="https://github.com/zhizuzhefu/open-webbridge/tree/main/open-webbridge-skill"><span class="lz">可选的 Agent Skill</span><span class="le">Optional agent skill</span></a></p>
+      </section>
+
+      <section class="section-grid" id="capabilities" aria-label="核心能力 / Key capabilities">
+        <article class="card section">
+          <h2><span class="lz">智能等待与可观测性</span><span class="le">Smart waiting &amp; observability</span></h2>
+          <p><span class="lz">内置 <code>wait_for</code>（元素可见/隐藏、文本、URL、JS 条件与 <code>networkidle</code>）、<code>console</code>（捕获 <code>console.error/warn</code> 与未捕获异常）以及轻量 <code>trace</code> 操作日志与失败自动截图留证。</span><span class="le">Built-in <code>wait_for</code> (selector state, text, URL, JS condition, and <code>networkidle</code>), <code>console</code> log &amp; exception capture, and lightweight <code>trace</code> logs with automatic failure screenshots.</span></p>
+        </article>
+        <article class="card section">
+          <h2><span class="lz">网络抓包与接口 Mock</span><span class="le">Network inspect &amp; Fetch mocking</span></h2>
+          <p><span class="lz">记录完整请求/响应头、POST body、耗时与失败原因，并支持基于 CDP Fetch 的路由拦截、响应 Mock（完整支持 UTF-8）与请求中止。</span><span class="le">Captures request/response headers, POST bodies, timings, and failures, plus CDP Fetch route interception, UTF-8 response mocking, and request aborting.</span></p>
+        </article>
+        <article class="card section">
+          <h2><span class="lz">增强交互与状态快照</span><span class="le">Rich interaction &amp; stateful snapshots</span></h2>
+          <p><span class="lz"><code>snapshot</code> 输出 <code>disabled</code>/<code>checked</code>/<code>expanded</code> 等无障碍状态并支持局部子树与精简模式；支持组合键、双击/右键、内部容器滚动、全页长截图与前进/后退/刷新。</span><span class="le"><code>snapshot</code> includes accessibility states (<code>disabled</code>, <code>checked</code>, <code>expanded</code>, etc.), scoped subtrees, and <code>interactiveOnly</code>; supports key combos, right/double click, container scroll, full-page screenshots, and history navigation.</span></p>
+        </article>
+        <article class="card section">
+          <h2><span class="lz">Cookie、Storage 与网页标注</span><span class="le">Cookies, storage &amp; page annotations</span></h2>
+          <p><span class="lz">支持读写删除 Cookie（含 HttpOnly，<code>clear</code> 默认限定当前作用域防误清）与 <code>localStorage</code>/<code>sessionStorage</code>，并保留人机协作的网页元素标注闭环。</span><span class="le">Read/write/delete cookies (including HttpOnly, with scoped safe <code>clear</code> defaults) and <code>localStorage</code>/<code>sessionStorage</code>, alongside interactive human-to-AI page annotations.</span></p>
+        </article>
       </section>
 
       <section class="card section">
@@ -132,6 +159,10 @@
           <article class="faq-item">
             <h3><span class="lz">AI Agent 可以使用我已有的登录状态吗？</span><span class="le">Can an AI agent use my existing Chrome login?</span></h3>
             <p><span class="lz">可以。扩展在你安装它的 Chrome 配置中执行操作，沿用该配置已有的登录会话。你可以让助手读取已经登录的看板、填写表单或导出报表。</span><span class="le">Yes. The extension runs actions in the Chrome profile where you install it and uses that profile's existing login sessions. An agent can read a dashboard you're signed in to, fill forms, or export reports.</span></p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="lz">支持 MCP 客户端或控制另一台电脑上的 Chrome 吗？</span><span class="le">Does it support MCP clients or controlling Chrome on another machine?</span></h3>
+            <p><span class="lz">支持。运行 <code>open-webbridge mcp</code> 即可作为标准 stdio MCP Server 接入；在可信局域网内，可通过 <code>OWB_DAEMON</code> 与 <code>OWB_TOKEN</code> 原生跨主机直连远程守护进程（截图和 PDF 自动回传至调用端本机）。在不可信网络中建议保持本地绑定并通过 SSH 隧道转发。</span><span class="le">Yes. Run <code>open-webbridge mcp</code> for a standard stdio MCP server. On a trusted LAN, set <code>OWB_DAEMON</code> and <code>OWB_TOKEN</code> to drive a remote daemon directly with automatic screenshot/PDF return to the caller machine. On untrusted networks, keep local bind and forward via an SSH tunnel.</span></p>
           </article>
           <article class="faq-item">
             <h3><span class="lz">为什么要用 Chrome 调试权限？</span><span class="le">Why does Chrome ask for debugger access?</span></h3>
