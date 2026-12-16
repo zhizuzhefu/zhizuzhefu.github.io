@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh" data-title-zh="InspectShot｜网页版自由截图与 F12 元素级精准拾取" data-title-en="InspectShot | Smart DOM Element Capture &amp; Local Visual Studio" data-desc-zh="100% 本地运行、零遥测的 Chrome MV3 扩展：融合 F12 智能 DOM 元素拾取与自由框选、原地标注美化、整页无滚动条长图、元素间距尺、取色器、网页贴图置顶与区域录屏导出 WebM/GIF。" data-desc-en="100% local, zero-telemetry Chrome MV3 extension combining F12 smart DOM element picking, freehand capture, in-place Konva annotations, card beautifier, clean full-page scrolling screenshots, spacing ruler, color picker, pin-to-page, and WebM/GIF region recording.">
+<head>
+  <meta charset="utf-8">
+  <script src="/assets/clean-url.js"></script>
+  <script src="/channo/i18n.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="./icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&amp;display=swap">
+  <title>InspectShot｜网页版自由截图与 F12 元素级精准拾取</title>
+  <meta name="description" content="100% 本地运行、零遥测的 Chrome MV3 扩展：融合 F12 智能 DOM 元素拾取与自由框选、原地标注美化、整页无滚动条长图、元素间距尺、取色器、网页贴图置顶与区域录屏导出 WebM/GIF。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://apps.zhizuzhefu.com/inspectshot/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://apps.zhizuzhefu.com/inspectshot/">
+  <link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/inspectshot/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/inspectshot/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InspectShot">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="InspectShot｜网页版自由截图与 F12 元素级精准拾取">
+  <meta property="og:description" content="网页版自由截图 + F12 元素级精准拾取：原地标注美化、整页无滚动条长图、元素间距尺、取色器、网页贴图与区域录屏（WebM / GIF），100% 本地处理零遥测。">
+  <meta property="og:url" content="https://apps.zhizuzhefu.com/inspectshot/">
+  <meta property="og:image" content="https://apps.zhizuzhefu.com/inspectshot/icon.png">
+  <meta property="og:image:alt" content="InspectShot 图标">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="InspectShot｜网页版自由截图与 F12 元素级精准拾取">
+  <meta name="twitter:description" content="网页版自由截图 + F12 元素级精准拾取：原地标注美化、整页无滚动条长图、元素间距尺、取色器、网页贴图与区域录屏（WebM / GIF），100% 本地处理零遥测。">
+  <meta name="twitter:image" content="https://apps.zhizuzhefu.com/inspectshot/icon.png">
+  <link rel="stylesheet" href="/channo/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://apps.zhizuzhefu.com/inspectshot/#software",
+    "name": "InspectShot",
+    "softwareVersion": "1.0.0",
+    "description": "100% 本地运行、零遥测的 Chrome Manifest V3 视觉截图与测绘工作台，提供 F12 智能 DOM 元素拾取与自由框选、原地标注美化、整页长图拼接、元素间距尺、取色器、网页贴图置顶及 WebM/GIF 区域录屏。",
+    "url": "https://apps.zhizuzhefu.com/inspectshot/",
+    "inLanguage": ["zh-Hans", "en"],
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "macOS, Windows, Linux (Google Chrome)",
+    "softwareRequirements": "Desktop Google Chrome (Manifest V3)",
+    "image": "https://apps.zhizuzhefu.com/inspectshot/icon.png",
+    "isAccessibleForFree": true,
+    "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="./">InspectShot</a>
+      <div class="nav-links">
+        <a class="active" href="./" aria-current="page"><span class="lz">首页</span><span class="le">Home</span></a>
+        <a href="#features"><span class="lz">核心能力</span><span class="le">Features</span></a>
+        <a href="#shortcuts"><span class="lz">快捷键</span><span class="le">Shortcuts</span></a>
+        <a href="./privacy.html"><span class="lz">隐私</span><span class="le">Privacy</span></a>
+        <a href="./feedback.html"><span class="lz">反馈</span><span class="le">Feedback</span></a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language / 语言">
+        <button class="on" type="button" data-set-lang="zh" aria-pressed="true" aria-label="简体中文">中</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="card page-title">
+      <div class="eyebrow"><span class="lz">InspectShot · 网页版自由截图 + F12 元素级精准拾取</span><span class="le">InspectShot · Freehand Capture + F12 Element Precision</span></div>
+      <h1><span class="lz">网页自由截图，配上 F12 元素级精准拾取。</span><span class="le">Freehand web screenshots with F12 DOM precision.</span></h1>
+      <p class="hero-lead"><span class="lz">无需反复打开 DevTools 核对盒模型。InspectShot 将 F12 智能 DOM 吸附、微信式自由框选、原地标注与美化卡片、整页无滚动条长图、元素间距尺、取色器、网页贴图置顶与区域录屏（WebM / GIF）收进一个 100% 本地运行的 Chrome 扩展，零后端、零遥测、零静态全站注入。</span><span class="le">Skip digging through DevTools just to frame a UI component. InspectShot combines smart F12 DOM snapping, seamless freehand capture, in-place Konva annotations and card beautifier, clean full-page scrolling screenshots, spacing ruler, color picker, pin-to-page overlays, and WebM/GIF region recording in one 100% local Chrome extension — zero backend, zero telemetry, zero static all-site scripts.</span></p>
+      <div class="hero-actions">
+        <a class="download-cta" href="#features"><span class="lz">了解全部能力</span><span class="le">Explore capabilities</span></a>
+        <span class="hero-note"><span class="lz">免费使用 · Chrome MV3 · 100% 本地处理零遥测</span><span class="le">Free to use · Chrome MV3 · 100% local &amp; zero telemetry</span></span>
+      </div>
+      <div class="pill-row">
+        <span class="pill"><span class="lz">智能 DOM 吸附 &amp; 自由框选</span><span class="le">DOM Snap &amp; Freehand</span></span>
+        <span class="pill"><span class="lz">原地标注与美化卡片</span><span class="le">Annotate &amp; Beautify</span></span>
+        <span class="pill"><span class="lz">整页无滚动条长图</span><span class="le">Clean Full-Page</span></span>
+        <span class="pill"><span class="lz">间距尺 · 取色器 · 贴图</span><span class="le">Ruler · Color · Pin</span></span>
+        <span class="pill"><span class="lz">区域录屏 WebM / GIF</span><span class="le">WebM / GIF Recorder</span></span>
+        <span class="pill"><span class="lz">零后端 · 零遥测</span><span class="le">Zero Backend &amp; Telemetry</span></span>
+      </div>
+    </section>
+
+    <section class="section-grid" id="features" aria-label="核心能力 / Core capabilities">
+      <article class="card section">
+        <h2><span class="lz">智能 DOM 吸附 &amp; 无缝自由框选</span><span class="le">Smart DOM Snapping &amp; Freehand Capture</span></h2>
+        <p><span class="lz">鼠标悬停即自动吸附网页任意节点边框，实时显示 <code>&lt;tag&gt;#id.class · W × H</code> 尺寸标签；滚轮或方向键快速游走父级、子级与兄弟元素。单击锁定元素，拖拽超过 <code>4px</code> 瞬间无缝切换为 8 手柄可调自由框选，截图前自动隐藏覆盖层，成片干净无遮罩残留。</span><span class="le">Hover any element to snap its bounding box with live <code>&lt;tag&gt;#id.class · W × H</code> badges, and step across parent, child, or sibling nodes with your scroll wheel or arrow keys. Click to capture the element or drag (&gt; 4px) to transition seamlessly into 8-handle freehand selection — the overlay hides automatically before capture for crisp PNGs.</span></p>
+      </article>
+      <article class="card section">
+        <h2><span class="lz">原地标注与卡片美化工作室</span><span class="le">In-Place Annotation &amp; Card Beautifier</span></h2>
+        <p><span class="lz">在 Shadow DOM 隔离的轻量 Konva 编辑器中直接批注：矩形、椭圆、箭头、自由画笔、文字、像素马赛克、高斯模糊与递增数字标（①②③），支持 50 步撤销/重做。一键开启 6 款渐变预设、圆角、内边距、阴影、macOS 窗口圆点与宽高比，支持复制（<code>Enter</code> / <code>Cmd+C</code>）、保存（<code>Cmd+S</code>）或贴图（<code>P</code>）。</span><span class="le">Annotate right on the page inside a Shadow DOM-isolated Konva studio: rectangle, ellipse, arrow, freehand pen, text, pixel mosaic, Gaussian blur, and numbered step badges, with 50-step Undo/Redo. Toggle 6 gradient presets, padding, border radius, shadow, macOS window dots, and aspect ratios — then copy (<code>Enter</code> / <code>Cmd+C</code>), save (<code>Cmd+S</code>), or pin (<code>P</code>).</span></p>
+      </article>
+      <article class="card section">
+        <h2><span class="lz">整页无滚动条长图拼接</span><span class="le">Clean Full-Page Scrolling Capture</span></h2>
+        <p><span class="lz">内置纯本地滚动拼接引擎，无需申请额外高危权限。首屏之后自动隐藏 <code>fixed</code> / <code>sticky</code> 悬浮导航防重影并处理滚动条干扰，通过 <code>OffscreenCanvas</code> 安全拼接（支持 <code>600ms</code> 节流退避，最大高度上限 <code>16,384px</code>），结束后自动还原原始滚动位置。</span><span class="le">Built-in local scroll-and-stitch engine requires no extra broad permissions. Automatically hides <code>fixed</code> and <code>sticky</code> headers after the first viewport to eliminate ghosting, stitches frames cleanly via <code>OffscreenCanvas</code> (with <code>600ms</code> rate-limit backoff up to <code>16,384px</code> height), and restores your scroll position afterward.</span></p>
+      </article>
+      <article class="card section">
+        <h2><span class="lz">元素间距尺、取色器与网页贴图</span><span class="le">Spacing Ruler, Color Picker &amp; Pin-to-Page</span></h2>
+        <p><span class="lz">间距尺精准测绘元素间外边距或父子容器四向内边距；原生 <code>EyeDropper</code> 与弹窗放大镜逐像素取色并自动去重记录 24 条 <code>HEX</code> / <code>RGB</code> / <code>HSL</code> 历史色板；Snipaste 风格网页贴图支持多图同屏置顶、拖拽、滚轮缩放（<code>0.25x–3.0x</code>）与透明度调节，不阻挡下方页面交互。</span><span class="le">Measure exact pixel margins between elements or four-side container padding with the Spacing Ruler. Sample pixels via native <code>EyeDropper</code> or the Popup magnifier loupe with 24 deduplicated <code>HEX</code>/<code>RGB</code>/<code>HSL</code> swatches. Float multiple screenshots above any page with drag, scroll-zoom (<code>0.25x–3.0x</code>), and opacity controls without blocking clicks.</span></p>
+      </article>
+      <article class="card section">
+        <h2><span class="lz">指定区域录屏导出 WebM / GIF</span><span class="le">Region Recording to WebM &amp; GIF</span></h2>
+        <p><span class="lz">框选网页局部或录制整页标签页，通过 <code>tabCapture</code> 与单一受管 Offscreen Document 在客户端本地完成裁剪与编码：支持导出高清 <code>WebM</code>（可选录制标签页音频并防静音回传）或由 <code>gifenc</code> 纯前端生成的 <code>GIF</code>（默认 12 fps，最长 60 秒）。本地 IndexedDB 自动保留最近 20 条录制供 Side Panel 预览与重下载。</span><span class="le">Record a selected region or full tab purely on your device via <code>tabCapture</code> and a managed Offscreen Document. Export crisp <code>WebM</code> (with optional tab audio) or client-side <code>GIF</code> animations powered by <code>gifenc</code> (12 fps default, up to 60s). Side Panel keeps up to 20 recent recordings in local IndexedDB for instant playback and re-download.</span></p>
+      </article>
+      <article class="card section">
+        <h2><span class="lz">Side Panel 工作台与最小权限设计</span><span class="le">Side Panel Studio &amp; Minimal Permissions</span></h2>
+        <p><span class="lz">支持快捷键与弹出面板即时唤起，也提供常驻 Side Panel 集中管理取色历史、录屏画廊与默认美化偏好。扩展不声明静态 <code>host_permissions</code>，也不向所有网页注入静态脚本；所有 UI 与编码库全部打包在本地，彻底杜绝远程代码与静默数据采集。</span><span class="le">Launch instantly from keyboard shortcuts or the popup, or keep the Side Panel Studio docked for color swatches, local recordings, and defaults. InspectShot declares zero static <code>host_permissions</code> and injects no static <code>&lt;all_urls&gt;</code> content scripts — every UI and encoder library is bundled locally inside the package.</span></p>
+      </article>
+    </section>
+
+    <section class="card section" id="privacy-promise">
+      <h2><span class="lz">100% 本地处理 · 零后端 · 零遥测</span><span class="le">100% Local Processing · Zero Backend · Zero Telemetry</span></h2>
+      <div class="columns">
+        <div class="lang-block lz">
+          <p>InspectShot 不设后端服务器、不设账号体系、不包含任何统计或崩溃上报 SDK，也不加载任何远程可执行代码。你的网页截图、DOM 测绘结果、色板历史与录屏文件始终只留在你自己的浏览器内。<a href="./privacy.html">查看完整隐私政策与 7 项权限说明 →</a></p>
+        </div>
+        <div class="lang-block le">
+          <p>InspectShot operates no backend servers, requires no account, ships zero analytics or crash-reporting SDKs, and executes zero remote code. Your screenshots, DOM measurements, color swatches, and recordings stay strictly inside your local browser profile. <a href="./privacy.html">Read the full privacy policy &amp; permission breakdown →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-stack">
+      <section class="card section" id="shortcuts">
+        <h2><span class="lz">快捷键一览</span><span class="le">Keyboard Shortcuts</span></h2>
+        <p><span class="lz">全局扩展快捷键可在浏览器 <code>chrome://extensions/shortcuts</code> 页面按需自定义；标注覆盖层内同时支持快速键位操作。</span><span class="le">Global extension shortcuts can be customized anytime at <code>chrome://extensions/shortcuts</code>. In-overlay controls accelerate annotation and export.</span></p>
+        <div class="columns">
+          <div class="lang-block lz">
+            <h3>全局启动快捷键</h3>
+            <ul class="feature-list">
+              <li><code>_execute_action</code>：打开 InspectShot 快捷面板</li>
+              <li><code>Alt+Shift+S</code>（<code>start-capture</code>）：启动智能元素 / 自由区域截图</li>
+              <li><code>Alt+Shift+R</code>（<code>start-ruler</code>）：启动页面元素间距尺子</li>
+              <li><code>Alt+Shift+F</code>（<code>start-fullpage</code>）：截取整页长图</li>
+            </ul>
+          </div>
+          <div class="lang-block le">
+            <h3>Global Launch Shortcuts</h3>
+            <ul class="feature-list">
+              <li><code>_execute_action</code>: Open InspectShot command menu</li>
+              <li><code>Alt+Shift+S</code> (<code>start-capture</code>): Start smart element &amp; region capture</li>
+              <li><code>Alt+Shift+R</code> (<code>start-ruler</code>): Start element spacing ruler</li>
+              <li><code>Alt+Shift+F</code> (<code>start-fullpage</code>): Capture full-page scrolling screenshot</li>
+            </ul>
+          </div>
+        </div>
+        <div class="columns">
+          <div class="lang-block lz">
+            <h3>覆盖层操作与导出</h3>
+            <ul class="feature-list">
+              <li><code>Enter</code> / <code>Cmd+C</code>（或 <code>Ctrl+C</code>）：复制 PNG 到剪贴板</li>
+              <li><code>Cmd+S</code>（或 <code>Ctrl+S</code>）：下载 PNG 图片</li>
+              <li><code>P</code>：贴图置顶到当前网页</li>
+              <li><code>Cmd+Z</code> / <code>Cmd+Shift+Z</code>：撤销 / 重做（最多 50 步）</li>
+              <li><code>Backspace</code> / <code>Delete</code>：删除选中标注 · <code>Esc</code>：退出</li>
+              <li><code>滚轮</code> / <code>方向键</code>：拾取时切换 DOM 父子与兄弟节点</li>
+            </ul>
+          </div>
+          <div class="lang-block le">
+            <h3>Overlay Editor &amp; Export</h3>
+            <ul class="feature-list">
+              <li><code>Enter</code> / <code>Cmd+C</code> (or <code>Ctrl+C</code>): Copy PNG to clipboard</li>
+              <li><code>Cmd+S</code> (or <code>Ctrl+S</code>): Download PNG file</li>
+              <li><code>P</code>: Pin screenshot above the page</li>
+              <li><code>Cmd+Z</code> / <code>Cmd+Shift+Z</code>: Undo / Redo (up to 50 steps)</li>
+              <li><code>Backspace</code> / <code>Delete</code>: Delete selected shape · <code>Esc</code>: Cancel</li>
+              <li><code>Scroll</code> / <code>Arrow Keys</code>: Navigate parent, child &amp; sibling DOM nodes</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section" id="permissions">
+        <h2><span class="lz">克制的权限边界</span><span class="le">Minimal Permission Footprint</span></h2>
+        <p><span class="lz">InspectShot 仅声明 7 项必需 Chrome API 权限，以及默认关闭、按需授权的 <code>optional_host_permissions</code>（<code>https://*/*</code>、<code>http://*/*</code>）：</span><span class="le">InspectShot declares only 7 required Chrome API permissions plus strictly on-demand <code>optional_host_permissions</code> (<code>https://*/*</code>, <code>http://*/*</code>):</span></p>
+        <div class="columns">
+          <div class="lang-block lz">
+            <ul class="simple-list">
+              <li><code>activeTab</code> 与 <code>scripting</code>：仅在用户点击或触发快捷键时临时读取当前页并运行时注入覆盖层。</li>
+              <li><code>storage</code>：在本地 <code>chrome.storage.local</code> 保存偏好设置与最多 24 条去重色板。</li>
+              <li><code>tabCapture</code> 与 <code>offscreen</code>：纯本地录制裁剪区域视频/GIF 并在受 CSP 限制页兜底写入剪贴板。</li>
+              <li><code>sidePanel</code> 与 <code>clipboardWrite</code>：提供侧边栏工作室画廊、原生取色与一键复制截图。</li>
+            </ul>
+            <p class="meta-note"><a href="./privacy.html">查看 7 项权限逐条审核说明与本地存储键值详情 →</a></p>
+          </div>
+          <div class="lang-block le">
+            <ul class="simple-list">
+              <li><code>activeTab</code> &amp; <code>scripting</code>: Temporary active-tab access and runtime overlay injection strictly on user trigger.</li>
+              <li><code>storage</code>: Stores local preferences and up to 24 deduplicated color swatches in <code>chrome.storage.local</code>.</li>
+              <li><code>tabCapture</code> &amp; <code>offscreen</code>: Local region WebM/GIF encoding and CSP-safe clipboard copy fallback.</li>
+              <li><code>sidePanel</code> &amp; <code>clipboardWrite</code>: Studio Side Panel gallery, native EyeDropper, and one-click PNG/color copy.</li>
+            </ul>
+            <p class="meta-note"><a href="./privacy.html">View full 7-permission justifications and local storage details →</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section">
+        <h2><span class="lz">常见问题</span><span class="le">Common Questions</span></h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3><span class="lz">InspectShot 会上传截图、录屏或网页数据吗？</span><span class="le">Does InspectShot upload screenshots, recordings, or browsing data?</span></h3>
+            <p><span class="lz">不会。InspectShot 没有后端服务器，也不包含任何统计或遥测 SDK。全部截图、DOM 测绘、Konva 标注、取色与 WebM/GIF 编码都在你自己的浏览器内完成。</span><span class="le">No. InspectShot has no backend server and includes zero analytics or telemetry SDKs. Every screenshot, DOM measurement, Konva annotation, color swatch, and WebM/GIF export is processed 100% locally inside your browser.</span></p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="lz">为什么从 Side Panel 发起截图时有时会提示授予站点权限？</span><span class="le">Why does launching from the Side Panel sometimes ask for site permission?</span></h3>
+            <p><span class="lz">为了不在安装时请求宽泛的全站读写权限，InspectShot 没有声明静态 <code>host_permissions</code>。当标签页尚未通过工具栏图标或快捷键获得 <code>activeTab</code> 授权时，扩展会按需请求单站点可选权限，用完可随时在设置页、Side Panel 或 <code>chrome://extensions</code> 中撤销。</span><span class="le">To avoid broad install-time site warnings, InspectShot declares zero static <code>host_permissions</code>. When a tab lacks an active <code>activeTab</code> grant (for example, invoking from the persistent Side Panel), InspectShot requests an optional per-origin permission on demand, which you can revoke anytime.</span></p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="lz">整页长图为什么不会出现悬浮导航重影？</span><span class="le">How does full-page capture avoid duplicate sticky headers?</span></h3>
+            <p><span class="lz">内置滚动拼接引擎会在首屏捕获完成后自动隐藏页面中的 <code>fixed</code> 与 <code>sticky</code> 悬浮元素，处理滚动条并按 <code>600ms</code> 间隔安全截取，全部拼接完成后自动恢复页面原有样式与滚动位置。</span><span class="le">The scroll-and-stitch engine automatically hides <code>fixed</code> and <code>sticky</code> elements after capturing the first viewport, manages scrollbar interference with safe <code>600ms</code> capture pacing, and restores your original page styles and scroll offset when finished.</span></p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="lz">本地保存的配置、色板与录屏如何清理？</span><span class="le">How are local settings, color swatches, and recordings managed or cleared?</span></h3>
+            <p><span class="lz">设置与最多 24 条色板保存在 <code>chrome.storage.local</code>，最近最多 20 条本地录屏保存在扩展域 IndexedDB（<code>inspectshot_media_db</code>）。你可以在 Side Panel 随时单条删除或清空，卸载扩展也会立即移除全部本地数据。</span><span class="le">Preferences and up to 24 color swatches live in <code>chrome.storage.local</code>, while up to 20 recent recordings live in extension-origin IndexedDB (<code>inspectshot_media_db</code>). You can delete items anytime from the Side Panel, and uninstalling removes all local data immediately.</span></p>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <footer class="card footer">
+      <p><a href="./"><span class="lz">首页</span><span class="le">Home</span></a> · <a href="./privacy.html"><span class="lz">隐私政策</span><span class="le">Privacy policy</span></a> · <a href="./feedback.html"><span class="lz">问题反馈</span><span class="le">Feedback</span></a> · <a href="mailto:zhizuzhefu@foxmail.com">zhizuzhefu@foxmail.com</a></p>
+      <small>© 2026 智足者富 · InspectShot</small>
+    </footer>
+  </main>
+  <button class="to-top" type="button" aria-label="回到顶部 / Back to top">↑</button>
+</body>
+</html>

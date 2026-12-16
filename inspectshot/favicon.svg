@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="studioBgGrad" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#3730a3" />
+    </linearGradient>
+    <radialGradient id="studioSheen" cx="40" cy="24" r="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="shutterWarm" x1="56" y1="56" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Studio Cobalt-Indigo base -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#studioBgGrad)" />
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#studioSheen)" />
+  <rect x="7.5" y="7.5" width="113" height="113" rx="26.5" stroke="#ffffff" stroke-opacity="0.24" stroke-width="3" />
+
+  <!-- Precision white viewfinder corner brackets -->
+  <path d="M29 48V35C29 31.6863 31.6863 29 35 29H48" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M80 29H93C96.3137 29 99 31.6863 99 35V48" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M99 80V93C99 96.3137 96.3137 99 93 99H80" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M48 99H35C31.6863 99 29 96.3137 29 93V80" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Precision optical reticle -->
+  <circle cx="64" cy="64" r="18" stroke="#ffffff" stroke-opacity="0.96" stroke-width="5.5" />
+  <path d="M64 35V41M64 87V93M35 64H41M87 64H93" stroke="#ffffff" stroke-opacity="0.78" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Leica warm orange shutter core -->
+  <circle cx="64" cy="64" r="7.5" fill="url(#shutterWarm)" />
+</svg>
