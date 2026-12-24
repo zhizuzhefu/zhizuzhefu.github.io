@@ -1,45 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://apps.zhizuzhefu.com/codebaby/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.zhizuzhefu.com/codebaby/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/codebaby/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/codebaby/"/>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://apps.zhizuzhefu.com/codebaby/basics.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.zhizuzhefu.com/codebaby/basics.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/codebaby/basics.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/codebaby/basics.html"/>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://apps.zhizuzhefu.com/codebaby/accept-ai-code.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.zhizuzhefu.com/codebaby/accept-ai-code.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/codebaby/accept-ai-code.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/codebaby/accept-ai-code.html"/>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://apps.zhizuzhefu.com/codebaby/download.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.zhizuzhefu.com/codebaby/download.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/codebaby/download.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/codebaby/download.html"/>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://apps.zhizuzhefu.com/codebaby/support.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.zhizuzhefu.com/codebaby/support.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/codebaby/support.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/codebaby/support.html"/>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://apps.zhizuzhefu.com/codebaby/privacy.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.zhizuzhefu.com/codebaby/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/codebaby/privacy.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/codebaby/privacy.html"/>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

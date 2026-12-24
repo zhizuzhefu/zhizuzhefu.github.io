@@ -1,27 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://apps.zhizuzhefu.com/inspectshot/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.zhizuzhefu.com/inspectshot/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/inspectshot/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/inspectshot/"/>
   </url>
   <url>
     <loc>https://apps.zhizuzhefu.com/inspectshot/privacy.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.zhizuzhefu.com/inspectshot/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/inspectshot/privacy.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/inspectshot/privacy.html"/>
   </url>
   <url>
     <loc>https://apps.zhizuzhefu.com/inspectshot/feedback.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.zhizuzhefu.com/inspectshot/feedback.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://apps.zhizuzhefu.com/inspectshot/feedback.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.zhizuzhefu.com/inspectshot/feedback.html"/>
   </url>
 </urlset>

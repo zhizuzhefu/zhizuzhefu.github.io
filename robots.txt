@@ -11,3 +11,6 @@ Sitemap: https://apps.zhizuzhefu.com/shellcove/sitemap.xml
 Sitemap: https://apps.zhizuzhefu.com/upupfrog/sitemap.xml
 Sitemap: https://apps.zhizuzhefu.com/zouqi/sitemap.xml
 Sitemap: https://apps.zhizuzhefu.com/inspectshot/sitemap.xml
+Sitemap: https://apps.zhizuzhefu.com/blueradar/sitemap.xml
+Sitemap: https://apps.zhizuzhefu.com/clearloupe/sitemap.xml
+Sitemap: https://apps.zhizuzhefu.com/formfill/sitemap.xml
