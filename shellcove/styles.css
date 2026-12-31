@@ -472,6 +472,7 @@ section[id] {
 .overview-phone-body {
   padding: 10px 14px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -637,8 +638,8 @@ section[id] {
   }
 
   .overview-tab {
-    font-size: 10px;
-    padding: 5px 3px;
+    font-size: 11px;
+    padding: 5px 2px;
   }
 }
 

@@ -32,7 +32,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://apps.zhizuzhefu.com/shellcove/privacy.html#page","url":"https://apps.zhizuzhefu.com/shellcove/privacy.html","name":"隐私政策：本地数据、剪贴板与配对｜Shellcove · 智能体团队","description":"任务留在你自己的 Mac 上。本页说明本地数据库与终端快照、系统钥匙串、纯内存定向剪贴板共享、Mac 与手机配对及 SDP 加密数据流、设备权限、PrivacyInfo 零追踪声明，以及网站统计和两个 App 没有统计 SDK。","inLanguage":["zh-CN","en"],"about":{"@id":"https://apps.zhizuzhefu.com/shellcove/#app"},"breadcrumb":{"@id":"https://apps.zhizuzhefu.com/shellcove/privacy.html#breadcrumbs"}},{"@type":"BreadcrumbList","@id":"https://apps.zhizuzhefu.com/shellcove/privacy.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Shellcove","item":"https://apps.zhizuzhefu.com/shellcove/"},{"@type":"ListItem","position":2,"name":"隐私政策","item":"https://apps.zhizuzhefu.com/shellcove/privacy.html"}]}]}</script>
   <script src="/assets/clean-url.js"></script>
   <script src="./i18n.js?v=9e172a3ad34b"></script>
-  <link rel="stylesheet" href="./styles.css?v=773278146ac2">
+  <link rel="stylesheet" href="./styles.css?v=39ee396ce30f">
 </head>
 <body>
 
@@ -108,7 +108,7 @@
               <li><strong>短时自动擦除与默认隐藏：</strong>内容在 <code>1 分钟</code> 后自动失效擦除，历史摘要在 <code>5 分钟</code> 后自动清空；不支持置顶，界面默认隐藏明文。</li>
               <li><strong>类型与体积上限：</strong>Mac↔iOS 仅支持纯文本、网址、富文本与图片（单张不超过 <code>50 MiB</code>，不传文件）；Mac↔Mac 额外支持单/多文件（每次最多 <code>20</code> 个、单文件不超过 <code>100 MiB</code>），接收后保存到 <code>~/Downloads/Shellcove/</code> 并由你自行管理（全局内存 Blob 缓存上限 <code>256 MiB</code>）。</li>
               <li><strong>防回环、权限隔离与零敏感日志：</strong>通过原生来源标记防止回环，<strong>AI 同事禁止访问</strong>共享剪贴板；撤销设备立即擦除内存剪贴板数据；日志不记录剪贴板正文、网址或文件名。</li>
-              <li><strong>iOS 分享扩展与快捷指令：</strong>使用 <code>ShellcoveShareExtension</code> 或系统快捷指令向已配对 Mac 发送/获取剪贴板时，仅传输必要内容与摘要，不落本地日志。</li>
+              <li><strong>iOS 分享扩展与快捷指令：</strong>使用 <code>ShellcoveShareExtension</code> 或系统快捷指令（「发送剪贴板到电脑」「获取电脑最新剪贴板」）向已配对 Mac 发送/获取剪贴板时，仅传输必要内容与摘要，不落本地日志。</li>
             </ul>
           </div>
           <div class="lang-block le" lang="en">
@@ -118,7 +118,7 @@
               <li><strong>Short expiry and hidden by default:</strong> Shared contents expire and are erased after <code>1 minute</code>, history summaries clear after <code>5 minutes</code>, pinning is not supported, and plaintext is hidden by default.</li>
               <li><strong>Types and size limits:</strong> Mac↔iOS supports plain text, URLs, rich text, and images (up to <code>50 MiB</code>, no files). Mac↔Mac additionally supports single or multiple files (up to <code>20</code> files per transfer, up to <code>100 MiB</code> per file), saved locally to <code>~/Downloads/Shellcove/</code> under your control (global in-memory blob cap <code>256 MiB</code>).</li>
               <li><strong>Anti-loopback, agent isolation, and zero sensitive logs:</strong> Native origin markers prevent sync loops, and <strong>AI agents are prohibited from accessing</strong> the shared clipboard. Revoking a device immediately wipes its in-memory clipboard data, and logs never record clipboard text, URLs, or file names.</li>
-              <li><strong>iOS Share Extension and Shortcuts:</strong> When using <code>ShellcoveShareExtension</code> or system Shortcuts to send or fetch clipboard items with your paired Mac, only the transferred content/summary is sent and nothing sensitive is written to logs.</li>
+              <li><strong>iOS Share Extension and Shortcuts:</strong> When using <code>ShellcoveShareExtension</code> or system Shortcuts ("Send Clipboard to Mac" and "Get Latest Mac Clipboard") to send or fetch clipboard items with your paired Mac, only the transferred content/summary is sent and nothing sensitive is written to logs.</li>
             </ul>
           </div>
         </div>
